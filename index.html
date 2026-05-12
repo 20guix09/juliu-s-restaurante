@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Juliu's Foodstore e Restaurante</title>
+  <meta name="description" content="Há 16 anos, o sabor da comida caseira que você ama. Buffet, marmitex, pratos feitos e carnes assadas em Londrina." />
+  <meta property="og:title" content="Juliu's Foodstore e Restaurante" />
+  <meta property="og:description" content="Buffet completo, marmitex e carnes assadas em Londrina." />
+  <meta property="og:image" content="hero.jpg" />
+  <link rel="icon" type="image/jpg" href="logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="preloader">
+    <div class="loader-content">
+      <img src="logo.jpg" alt="Juliu's" class="loader-logo" />
+      <div class="loader-bar"></div>
+    </div>
+  </div>
+
+  <a href="https://wa.me/554399415334?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informações." target="_blank" class="whatsapp-float" aria-label="Pedir pelo WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <header class="header">
+    <div class="container header-flex">
+      <a href="#inicio" class="brand" aria-label="Voltar para o início">
+        <img src="logo.jpg" alt="Logo Juliu's" />
+        <div>
+          <strong>JULIU'S</strong>
+          <span>FOODSTORE<br />E RESTAURANTE</span>
+        </div>
+      </a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <nav class="nav" id="navMenu">
+        <a href="#inicio" class="active">Início</a>
+        <a href="#sobre">Sobre nós</a>
+        <a href="#cardapio">Serviço</a>
+        <a href="#marmitex">Marmitex</a>
+        <a href="#contato">Contato</a>
+        <a href="javascript:void(0)" data-open-cardapio>Cardápio</a>
+      </nav>
+
+      <a href="https://wa.me/554399415334?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informações." target="_blank" class="btn btn-red header-cta">
+        <i class="fa-brands fa-whatsapp"></i> Peça pelo WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-text reveal-up">
+          <h1>Há 16 anos,<br /><span>o sabor da comida caseira que você ama!</span></h1>
+          <p>No Juliu's, cada prato é preparado com amor, ingredientes selecionados e aquele tempero especial que lembra casa.</p>
+          <div class="hero-actions">
+            <a href="https://wa.me/554399415334?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informações." target="_blank" class="btn btn-red"><i class="fa-brands fa-whatsapp"></i> Peça pelo WhatsApp</a>
+            <button type="button" class="btn btn-outline" data-open-cardapio>Ver cardápio</button>
+          </div>
+        </div>
+        <div class="hero-photo reveal-up delay-1">
+          <img src="hero.jpg" alt="Costela assada do Juliu's" />
+          <img class="selo-img" src="selo.png" alt="Especialidade da casa: costela assada" />
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div class="container benefits-grid reveal-up">
+        <article><i class="fa-solid fa-bowl-food"></i><div><h3>Buffet completo</h3><p>Mais de 40 pratos servidos no quilo.</p></div></article>
+        <article><i class="fa-solid fa-burger"></i><div><h3>Pratos feitos</h3><p>Opções diárias para quem busca rapidez.</p></div></article>
+        <article><i class="fa-solid fa-box-open"></i><div><h3>Marmitex</h3><p>Retirada, delivery próprio e iFood.</p></div></article>
+        <article><i class="fa-solid fa-location-dot"></i><div><h3>Estrutura completa</h3><p>Ambiente amplo, rooftop, acessível e confortável.</p></div></article>
+      </div>
+    </section>
+
+    <section class="about" id="sobre">
+      <div class="container about-grid">
+        <div class="about-text reveal-left">
+          <span class="section-kicker">Sobre nós</span>
+          <h2>Tradição, sabor e qualidade <span>desde 2008</span></h2>
+          <p>O Juliu's Foodstore e Restaurante é referência em Londrina quando o assunto é comida caseira e carnes assadas.</p>
+          <p>São 16 anos de dedicação para oferecer o melhor atendimento, pratos deliciosos e um ambiente acolhedor para você e sua família.</p>
+          <a href="#contato" class="btn btn-light">Conheça nossa história</a>
+        </div>
+        <div class="about-img reveal-right">
+          <img src="sobre.jpg" alt="Ambiente do Juliu's Restaurante" />
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section" id="cardapio">
+      <div class="container">
+        <div class="section-title reveal-up">
+          <span class="section-kicker">O que servimos</span>
+          <h2>Sabores que fazem parte do seu dia</h2>
+        </div>
+        <div class="cards-grid">
+          <article class="food-card reveal-up"><img src="buffet.jpg" alt="Buffet completo" /><div><h3>Buffet completo</h3><p>Mais de 40 opções de pratos variados e frescos todos os dias.</p></div></article>
+          <article class="food-card reveal-up delay-1"><img src="carnes.jpg" alt="Carnes assadas" /><div><h3>Carnes assadas</h3><p>Nossa especialidade: carnes assadas no ponto certo.</p></div></article>
+          <article class="food-card reveal-up delay-2"><img src="pf.jpg" alt="Pratos feitos" /><div><h3>Pratos feitos (PF)</h3><p>Opções diárias de refeições completas e equilibradas.</p></div></article>
+          <article class="food-card reveal-up delay-3"><img src="self.jpg" alt="Self service" /><div><h3>Self service</h3><p>Variedade e qualidade para montar seu prato como quiser.</p></div></article>
+        </div>
+        <div class="cardapio-cta reveal-up">
+          <button type="button" class="btn btn-red" data-open-cardapio><i class="fa-solid fa-book-open"></i> Ver cardápio completo</button>
+          <p>Confira self service da semana, assados na brasa e marmitex.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="marmitex" id="marmitex">
+      <div class="container marmitex-grid">
+        <img src="marmita.jpg" alt="Marmitex do Juliu's" class="marmitex-img reveal-left" />
+        <div class="marmitex-text reveal-right">
+          <h2>Marmitex <span>do jeito que você precisa!</span></h2>
+          <ul>
+            <li><i class="fa-solid fa-check"></i> Retirada no local</li>
+            <li><i class="fa-solid fa-check"></i> Disk entrega próprio</li>
+            <li><i class="fa-solid fa-check"></i> iFood</li>
+            <li><i class="fa-solid fa-check"></i> Praticidade e sabor para o seu dia!</li>
+          </ul>
+          <a href="https://wa.me/554399415334?text=Olá!%20Vim%20pelo%20site%20e%20quero%20pedir%20uma%20marmitex." target="_blank" class="btn btn-red">Peça sua marmitex</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contato">
+      <div class="container contact-grid">
+        <article class="contact-card reveal-up"><h3>Onde estamos</h3><p>R. Arcindo Sardo, 520<br />Jardim Coliseu<br />Londrina - PR</p><a href="https://maps.google.com/?q=R.+Arcindo+Sardo,+520,+Londrina+-+PR" target="_blank" class="btn btn-light">Ver no mapa</a></article>
+        <article class="contact-image reveal-up delay-1"><img src="fachada.jpg" alt="Fachada do Juliu's Restaurante" /></article>
+        <article class="contact-card reveal-up delay-2"><h3>Horário de funcionamento</h3><p><strong>Segunda à Sexta</strong><br />10h30 às 14h00</p><p><strong>Sábado</strong><br />10h30 às 14h00</p><p><strong>Domingo</strong><br />Fechado</p></article>
+        <article class="contact-card reveal-up delay-3"><h3>Fale conosco</h3><p class="phone"><i class="fa-brands fa-whatsapp"></i> (43) 9941-5334</p><p>Siga nosso Instagram e fique por dentro do cardápio do dia, novidades e promoções!</p><a href="https://www.instagram.com/julius.restaurante?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="btn btn-light">Ir para o Instagram</a></article>
+      </div>
+    </section>
+  </main>
+
+
+  <div class="cardapio-modal" id="cardapioModal" aria-hidden="true">
+    <div class="cardapio-overlay" data-close-cardapio></div>
+    <div class="cardapio-box" role="dialog" aria-modal="true" aria-labelledby="cardapioTitulo">
+      <div class="cardapio-head">
+        <div>
+          <span class="section-kicker">Cardápio completo</span>
+          <h2 id="cardapioTitulo">Escolha sua opção preferida</h2>
+        </div>
+        <button type="button" class="cardapio-close" data-close-cardapio aria-label="Fechar cardápio"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <div class="cardapio-tabs" role="tablist" aria-label="Categorias do cardápio">
+        <button class="tab-btn active" data-tab="self">Self service</button>
+        <button class="tab-btn" data-tab="assados">Assados</button>
+        <button class="tab-btn" data-tab="marmitex">Marmitex</button>
+      </div>
+
+      <div class="tab-panel active" id="self">
+        <div class="cardapio-grid self-grid">
+          <img src="segunda.jpg" alt="Cardápio self service de segunda-feira" />
+          <img src="terca.jpg" alt="Cardápio self service de terça-feira" />
+          <img src="quarta.jpg" alt="Cardápio self service de quarta-feira" />
+          <img src="quinta.jpg" alt="Cardápio self service de quinta-feira" />
+          <img src="sexta.jpg" alt="Cardápio self service de sexta-feira" />
+          <img src="sabado.jpg" alt="Cardápio self service de sábado" />
+        </div>
+      </div>
+
+      <div class="tab-panel" id="assados">
+        <div class="cardapio-grid two-grid">
+          <img src="assados_01.jpg" alt="Cardápio de assados na brasa: suína, frango e bovina" />
+          <img src="assados_02.jpg" alt="Cardápio de assados na brasa: acompanhamentos e kit feijoada" />
+        </div>
+      </div>
+
+      <div class="tab-panel" id="marmitex">
+        <div class="cardapio-grid marmitex-grid-modal">
+          <img src="marmitex_cardapio_01.jpg" alt="Cardápio de marmitex" />
+          <img src="marmitex_cardapio_02.jpg" alt="Cardápio de cada dia" />
+          <img src="marmitex_cardapio_03.jpg" alt="Cardápio de cada dia sexta, sábado e domingo" />
+        </div>
+      </div>
+
+      <div class="cardapio-footer">
+        <a href="https://wa.me/554399415334?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20cardápio%20de%20hoje." target="_blank" class="btn btn-red"><i class="fa-brands fa-whatsapp"></i> Pedir pelo WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-flex">
+      <a href="#inicio" class="brand"><img src="logo.jpg" alt="Logo Juliu's" /><div><strong>JULIU'S</strong><span>FOODSTORE<br />E RESTAURANTE</span></div></a>
+      <nav>
+        <a href="#inicio">Início</a>
+        <a href="javascript:void(0)" data-open-cardapio>Cardápio</a>
+        <a href="#cardapio">Serviço</a>
+        <a href="#marmitex">Marmitex</a>
+        <a href="#sobre">Sobre nós</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <p>© 2026 Juliu's Foodstore e Restaurante.<br />Todos os direitos reservados.<br / >Desenvolvido por GM Web.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
